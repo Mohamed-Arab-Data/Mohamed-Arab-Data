@@ -5,8 +5,8 @@
 ## 👨‍💻 About Me
 
 - 📡 RNPO Supervisor Engineer at Somtel Telecommunications.
-- 📊 Interested in ICT Statistics, Data Analytics, and Data Operations.
 - 🎓 BSc in Electronic and Communication Engineering.
+- 📊 Interested in ICT Statistics, Data Analytics, and Data Operations.
 - 🌍 Based in Somalia | Open to Remote Opportunities.
 - 🧩 Passionate about transforming datasets into meaningful insights that support better decisions.
 
